@@ -10,7 +10,7 @@ Disponibilidad: Disponibilidad dependiente del usuario
 Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
 
 ***
-
+## Interesado #2
 Nombre: Gerente General
 Función: Gerente
 Relevancia: Alta
@@ -22,7 +22,7 @@ Disponibilidad: Disponibilidad correspondiente a un horario establecido
 Objetivos: Es el encargado  por lo tanto necesita el sistema lo más estable, organizado y predispuesto, debe cumplir con los requisitos propuestos.
 
 ***
-
+## Interesado #3
 Nombre: Ministerio de salud y protección social
 Función: Entidades Gubernamentales 
 Relevancia: Alta
@@ -34,7 +34,7 @@ Disponibilidad: El saneamiento de la población
 Objetivos: Protección y cumplimiento de los requerimientos de una entidad ante la ley. 
 
 ***
-
+Interesado #4
 Nombre: Emanuel Acevedo
 Función: Administrador del sistema
 Relevancia: Alta
