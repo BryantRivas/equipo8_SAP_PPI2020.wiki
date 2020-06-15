@@ -1,1 +1,1 @@
-![Diagrama Espina de Pescado](https://drive.google.com/file/d/1FqWpm71qAwD4kpEJNUZzeHg5qC-vCP-d/view?usp=sharing)
+![Diagrama Espina de Pescado](https://emanuelfotosmedia.blogspot.com/p/blog-page.html)
