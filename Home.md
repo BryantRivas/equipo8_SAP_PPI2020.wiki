@@ -1,1 +1,1 @@
-Welcome to the equipo8_SAP_PPI2020 wiki!
+[https://emanuelfotosmedia.blogspot.com/p/blog-page.html](https://emanuelfotosmedia.blogspot.com/p/blog-page.html)
