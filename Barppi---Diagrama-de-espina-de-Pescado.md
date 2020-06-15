@@ -1,1 +1,3 @@
-![Diagrama Espina de Pescado](https://www.bing.com/images/search?view=detailV2&ccid=W9D2SCfX&id=F8A095964DDD94681ABEB0C507F7028A73DDF720&thid=OIP.W9D2SCfXvFp_Re_rMMcgoAHaDj&mediaurl=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FChristian_Arturo_Juarez%2Fpublication%2F303959925%2Ffigure%2Ffig17%2FAS%3A372889179181067%401465915116711%2FFigura-23-Construccion-del-diagrama-de-espina-de-pescado.png&exph=296&expw=616&q=diagrama+de+espina+de+pescado&simid=608055244383651207&ck=51F00BE01B817BD96C7345E00698C6B8&selectedindex=2&adlt=demote&shtp=GetUrl&shid=55555b6c-1c03-404d-a98c-0b0ba4a59bd8&shtk=Q29uc3RydWNjacOzbiBkZWwgZGlhZ3JhbWEgZGUgZXNwaW5hIGRlIHBlc2NhZG8gfCBEb3dubG9hZCAuLi4%3D&shdk=RW5jb250cmFkbyBlbiBCaW5nIGRlc2RlIHd3dy5yZXNlYXJjaGdhdGUubmV0&shhk=zlOUyzCiedujxoa0LR9XEMsMdW4UPl3FEcmmacOqLtw%3D&form=EX0023&shth=OSH.lVncD7oXHRyEII8DoXcWaA)
+https://emanuelfotosmedia.blogspot.com/p/blog-page.html
+
+Ingrese en el link para visualizar el diagrama de espina de pescado
