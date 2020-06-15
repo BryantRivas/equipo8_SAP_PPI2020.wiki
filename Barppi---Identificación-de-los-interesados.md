@@ -1,0 +1,38 @@
+Nombre: Estudiante
+Función: Usuario
+Relevancia: Alta
+Rol en el Sistema: Estudiante del Politécnico Jaime Isaza Cadavid
+Contacto: nombreusuario@elpoli.edu.co
+Responsabilidades: Hacer un correcto uso del sistema para crear espacios de estudio con monitores u otros estudiantes además de dar retroalimentación sobre la plataforma
+Conocimientos: Éste interesado conoce la metodología de monitorias y estudio en grupo además de saber utilizar diversas plataformas web
+Disponibilidad: Disponibilidad dependiente del usuario
+Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
+
+Nombre: Gerente General
+Función: Gerente
+Relevancia: Alta
+Rol en el Sistema: a  cargo de la dirección o coordinación de una organización
+Contacto: Gerentegeneral@hotmail.com
+Responsabilidades: Mantener en un correcto orden su institución, para un correcto funcionamiento del mismo. 
+Conocimientos: Saber utilizar sus recursos en el desarrollo y mantenimiento de su sistema
+Disponibilidad: Disponibilidad correspondiente a un horario establecido
+Objetivos: Es el encargado  por lo tanto necesita el sistema lo más estable, organizado y predispuesto, debe cumplir con los requisitos propuestos.
+Nombre: Ministerio de salud y protección social
+Función: Entidades Gubernamentales 
+Relevancia: Alta
+Rol en el Sistema: Autorización para ejecutar las funciones 
+Contacto: Ministeriodesalud@.edu.co
+Responsabilidades: Hacer las aclaraciones respectivas a la ley establecida para un buen funcionamiento de la organización. 
+Conocimientos: Protección de la ley.
+Disponibilidad: El saneamiento de la población
+Objetivos: Protección y cumplimiento de los requerimientos de una entidad ante la ley. 
+
+Nombre: Emanuel Acevedo
+Función: Administrador del sistema
+Relevancia: Alta
+Rol en el Sistema: Administra la entidad
+Contacto: Administrador@gmail.co
+Responsabilidades: Velar por el funcionamiento del sistema
+Conocimientos: Utiliza distintos caminos para llegar a su propósito
+Disponibilidad: Siempre está disponible
+Objetivos: Administrar el sistema de tal forma que siga con su respectivo funcionamiento.
