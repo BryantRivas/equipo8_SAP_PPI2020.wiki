@@ -35,7 +35,7 @@ Objetivos: Protección y cumplimiento de los requerimientos de una entidad ante 
 
 ***
 
-Interesado #4
+## Interesado #4
 Nombre: Emanuel Acevedo
 Función: Administrador del sistema
 Relevancia: Alta
