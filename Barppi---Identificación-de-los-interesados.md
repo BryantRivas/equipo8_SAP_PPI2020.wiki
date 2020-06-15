@@ -1,6 +1,4 @@
 Nombre: Estudiante
-***
-
 Función: Usuario
 Relevancia: Alta
 Rol en el Sistema: Estudiante del Politécnico Jaime Isaza Cadavid
@@ -9,6 +7,8 @@ Responsabilidades: Hacer un correcto uso del sistema para crear espacios de estu
 Conocimientos: Éste interesado conoce la metodología de monitorias y estudio en grupo además de saber utilizar diversas plataformas web
 Disponibilidad: Disponibilidad dependiente del usuario
 Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
+
+***
 
 Nombre: Gerente General
 Función: Gerente
@@ -19,6 +19,9 @@ Responsabilidades: Mantener en un correcto orden su institución, para un correc
 Conocimientos: Saber utilizar sus recursos en el desarrollo y mantenimiento de su sistema
 Disponibilidad: Disponibilidad correspondiente a un horario establecido
 Objetivos: Es el encargado  por lo tanto necesita el sistema lo más estable, organizado y predispuesto, debe cumplir con los requisitos propuestos.
+
+***
+
 Nombre: Ministerio de salud y protección social
 Función: Entidades Gubernamentales 
 Relevancia: Alta
@@ -28,6 +31,8 @@ Responsabilidades: Hacer las aclaraciones respectivas a la ley establecida para 
 Conocimientos: Protección de la ley.
 Disponibilidad: El saneamiento de la población
 Objetivos: Protección y cumplimiento de los requerimientos de una entidad ante la ley. 
+
+***
 
 Nombre: Emanuel Acevedo
 Función: Administrador del sistema
