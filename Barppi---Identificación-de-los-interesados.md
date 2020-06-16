@@ -1,13 +1,13 @@
 ## Interesado #1
 1. Nombre: Estudiante
-Función: Usuario
-Relevancia: Alta
-Rol en el Sistema: Estudiante del Politécnico Jaime Isaza Cadavid
-Contacto: nombreusuario@elpoli.edu.co
-Responsabilidades: Hacer un correcto uso del sistema para crear espacios de estudio con monitores u otros estudiantes además de dar retroalimentación sobre la plataforma
-Conocimientos: Éste interesado conoce la metodología de monitorias y estudio en grupo además de saber utilizar diversas plataformas web
-Disponibilidad: Disponibilidad dependiente del usuario
-Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
+2. Función: Usuario
+3. Relevancia: Alta
+4. Rol en el Sistema: Estudiante del Politécnico Jaime Isaza Cadavid
+5. Contacto: nombreusuario@elpoli.edu.co
+6. Responsabilidades: Hacer un correcto uso del sistema para crear espacios de estudio con monitores u otros estudiantes además de dar retroalimentación sobre la plataforma
+7. Conocimientos: Éste interesado conoce la metodología de monitorias y estudio en grupo además de saber utilizar diversas plataformas web
+8. Disponibilidad: Disponibilidad dependiente del usuario
+9. **asd**Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
 
 ***
 ## Interesado #2
