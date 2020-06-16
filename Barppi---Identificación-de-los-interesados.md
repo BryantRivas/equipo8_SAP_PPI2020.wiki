@@ -1,8 +1,8 @@
 **Mantener Informado=**  Gerente 
 
-**Mantener Satisfechos=** 
+**Mantener Satisfechos=** Administradores del sistema
 
-**Gestionar Atentamente=** Usuarios, Administradores del sistema , Instituciones , Entidades Gubernamentales
+**Gestionar Atentamente=** Usuarios , Instituciones , Entidades Gubernamentales
 
 ![Importancia de los interesados](https://1.bp.blogspot.com/-I0bl4fEpjuo/Xukq-Tdq1hI/AAAAAAAAGYU/HlmJp39GcDwhPx2-Cdx-nXDkPKQYz0uIQCK4BGAsYHg/s571/Importancia%2Bde%2Blos%2Binteresados.PNG)
 
