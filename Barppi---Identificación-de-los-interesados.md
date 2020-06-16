@@ -1,5 +1,5 @@
 ## Interesado #1
-Nombre: Estudiante
+1. Nombre: Estudiante
 Función: Usuario
 Relevancia: Alta
 Rol en el Sistema: Estudiante del Politécnico Jaime Isaza Cadavid
