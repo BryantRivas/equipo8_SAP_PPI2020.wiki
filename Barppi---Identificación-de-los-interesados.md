@@ -26,7 +26,7 @@
 1. **Nombre:** Ministerio de salud y protección social
 2. **Función:** Entidades Gubernamentales 
 3. **Relevancia:** Alta
-4. **Rol en el Sistema: **Autorización para ejecutar las funciones 
+4. **Rol en el Sistema:** Autorización para ejecutar las funciones 
 5. **Contacto:** Ministeriodesalud@.edu.co
 6. **Responsabilidades:** Hacer las aclaraciones respectivas a la ley establecida para un buen funcionamiento de la organización. 
 7. **Conocimientos:** Protección de la ley.
@@ -37,11 +37,11 @@
 
 ## Interesado #4
 1. **Nombre:** Emanuel Acevedo
-2. **Función:**Administrador del sistema
+2. **Función:** Administrador del sistema
 3. **Relevancia:** Alta
 4. **Rol en el Sistema:** Administra la entidad
 5. **Contacto:** Administrador@gmail.co
 6. **Responsabilidades:** Velar por el funcionamiento del sistema
-7. **Conocimientos: **Utiliza distintos caminos para llegar a su propósito
-8. **Disponibilidad: **Siempre está disponible
-9. **Objetivos: **Administrar el sistema de tal forma que siga con su respectivo funcionamiento.
+7. **Conocimientos:** Utiliza distintos caminos para llegar a su propósito
+8. **Disponibilidad:** Siempre está disponible
+9. **Objetivos:** Administrar el sistema de tal forma que siga con su respectivo funcionamiento.
