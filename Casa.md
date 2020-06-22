@@ -9,7 +9,10 @@ Debido a la crisis sanitaria producida por la covid-19, a las personas se les ha
 * Bryant Rivas Barrientos
 # Declaración de la situación de problema
 Debido a la crisis sanitaria producida por la covid-19, a las personas se les hace más difícil  acceder a un peluquer@ certificad@ que cumpla las normas de saneamiento, debido a limitados caminos de comunicación con estos  y procesos intrincados entre cliente-servicio y como resultado de esto, es necesario crear un canal de comunicación seguro y de fácil acceso, tanto para clientes como trabajadores donde se cumplan todas las medidas sanitarias.
- 
+
+***
+
+# Barppi   Diagrama de espina de Pescado
 ![Diagrama Espina de Pescado](https://1.bp.blogspot.com/-U7juPVdS_y8/XueGyEpc4aI/AAAAAAAAGU4/MTgvPsQy0BYVzXtQJDuXlxtCYrzpoKKHACK4BGAsYHg/s970/Diagrama%2Bde%2BEspina%2Bde%2BPescado.PNG)
 
 Puede encontrar la imagen en el siguiente link:
