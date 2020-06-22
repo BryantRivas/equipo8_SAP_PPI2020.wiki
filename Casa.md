@@ -87,7 +87,7 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 9. **Objetivos:** Administrar el sistema de tal forma que siga con su respectivo funcionamiento.
 
 ***
-## Validación
+## Validación con al menos 5 usuarios
 ![Validación Con 5 Usuarios](https://1.bp.blogspot.com/-cyjFE_4_sm0/XvE_ZTsFI5I/AAAAAAAAGfY/1xP1rLRctpkR0JSNxdFIgLBnAKxiqdWSQCK4BGAsYHg/w570-h625/Validacion%2BCuadrante%2B%25231.PNG)
 
 Puede encontrar la imagen en el siguiente link:
