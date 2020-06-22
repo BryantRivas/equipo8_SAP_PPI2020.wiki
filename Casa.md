@@ -85,3 +85,7 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 7. **Conocimientos:** Utiliza distintos caminos para llegar a su propósito
 8. **Disponibilidad:** Siempre está disponible
 9. **Objetivos:** Administrar el sistema de tal forma que siga con su respectivo funcionamiento.
+
+***
+![Validación Con 5 Usuarios](https://1.bp.blogspot.com/-cyjFE_4_sm0/XvE_ZTsFI5I/AAAAAAAAGfY/1xP1rLRctpkR0JSNxdFIgLBnAKxiqdWSQCK4BGAsYHg/w570-h625/Validacion%2BCuadrante%2B%25231.PNG)
+
