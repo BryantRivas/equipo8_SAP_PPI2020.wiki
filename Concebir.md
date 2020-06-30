@@ -60,16 +60,16 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 
 </td>
 <td>
-**1.**Evitar contagio. 
+**1.** Evitar contagio. 
 
-**2.**Mantener un corte de cabello satisfactorio. 
+**2.** Mantener un corte de cabello satisfactorio. 
 
 
-**3.**Mejorar la calidad de acceso a un peluquer@. 
+**3.** Mejorar la calidad de acceso a un peluquer@. 
 
-**4.**Facilitar un modo de expansión para una forma de trabajo.
+**4.** Facilitar un modo de expansión para una forma de trabajo.
 
-**5.**Disminuir la muerte por contagio. 
+**5.** Disminuir la muerte por contagio. 
 
 </td>
 </tr>
