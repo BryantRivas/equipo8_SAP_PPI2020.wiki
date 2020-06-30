@@ -24,9 +24,7 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 
 <table>
   <tr>
-    <th>
-<th>Hola A Todos </th>
-</th>
+    <th></th>
     <th>Mañana</th>
     <th>Viernes</th>
   </tr>
