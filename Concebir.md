@@ -15,7 +15,7 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page.html
 
 ***
 ## Vision del Producto
-Es un producto para el público que tienen que buscar un peluquer@ en la ciudad, muchas veces sin éxito se llama barppi y es una Plataforma móvil que permitirá buscar y reservar citas con barbero disponibles en la ciudad desde un dispositivo móvil a diferencia de buscar al mismo personalmente, nuestro producto le ahorra tiempo y esfuerzo al conseguir un corte de pelo y para conseguir clientes.
+Es un producto para el público que tienen que buscar un peluquer@ en la ciudad, muchas veces sin éxito, se llama barppi y es una Plataforma móvil que permitirá buscar y reservar citas con barbero disponibles en la ciudad desde un dispositivo móvil a diferencia de buscar al mismo personalmente, nuestro producto le ahorra tiempo y esfuerzo al conseguir un corte de pelo y para conseguir clientes.
  
 ![Diagrama Espina de Pescado](https://1.bp.blogspot.com/-3uwaVf3uFzQ/XufSD0w0yyI/AAAAAAAAGXU/EJwmsMX-ADgDvyBzi96vpSv4SN8l-jKzACK4BGAsYHg/s582/Vision%2Bdel%2BProducto.PNG)
 
@@ -24,7 +24,9 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 
 <table>
   <tr>
-    <th>Hoy</th>
+    <th>
+<th>Hola A Todos </th>
+</th>
     <th>Mañana</th>
     <th>Viernes</th>
   </tr>
