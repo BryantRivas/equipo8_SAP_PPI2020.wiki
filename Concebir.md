@@ -41,24 +41,22 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 **Personas:** Usuarios con la necesidad de un corte de cabello.
 </td>
 <td>
-1. Evitar contagio por el virus.
+**1.** Evitar contagio por el virus.
 
 
-** 2. ** Satisfacer la necesidad de un corte de cabello.
+**2.** Satisfacer la necesidad de un corte de cabello.
 
-** 3. ** Utilizar las herramientas electrónicas para satisfacer las necesidades.
+**3.** Utilizar las herramientas electrónicas para satisfacer las necesidades.
 
 </td>
 <td>
-**1.**Permitir a el usuario poder comunicarse con un peloquer@.
+**1.** Permitir a el usuario poder comunicarse con un peloquer@.
 
+**2.** Mejor acceso a un corte de cabello. 
 
-**2.**Mejor acceso a un corte de cabello. 
+**3.** Solicitar citas.
 
-**3.**Solicitar citas.
-
-
-**4.**Mostrar a los peluquer@ una nueva forma de trabajo. 
+**4.** Mostrar a los peluquer@ una nueva forma de trabajo. 
 
 </td>
 <td>
