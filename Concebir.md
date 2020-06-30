@@ -27,18 +27,12 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
     <th>Visión: Ser una aplicación móvil que administra a peluquer@s, los cuales satisfacen la necesidad de un corte de cabello a los usuarios; ya no perdiendo tiempo en buscar una cita, o arriesgarse a ser contagiado. </th>
 <table>
 <tr>
-<td>Interesados</td>
-<td>Necesidades</td>
-<td>Caracteristicas del producto</td>
-<td>Beneficios</td>
+<th>Interesados</th>
+<th>Necesidades</th>
+<th>Caracteristicas del producto</th>
+<th>Beneficios</th>
 </tr>
 </table>
-  </tr>
-  <tr>
-    <td>Soleado</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
-  </tr>
 </table>
 
 ***
