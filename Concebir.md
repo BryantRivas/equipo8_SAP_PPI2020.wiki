@@ -19,9 +19,6 @@ Es un producto para el público que tienen que buscar un peluquer@ o barbe@ en l
  
 ![Diagrama Espina de Pescado](https://1.bp.blogspot.com/-3uwaVf3uFzQ/XufSD0w0yyI/AAAAAAAAGXU/EJwmsMX-ADgDvyBzi96vpSv4SN8l-jKzACK4BGAsYHg/s582/Vision%2Bdel%2BProducto.PNG)
 
-Puede encontrar la imagen en el siguiente link:
-https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
-
 <table>
   <tr>
     <th>Visión:</th>
