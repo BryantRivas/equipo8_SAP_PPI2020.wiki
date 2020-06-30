@@ -24,9 +24,7 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 
 <table>
   <tr>
-    <th></th>
-    <th>Mañana</th>
-    <th>Viernes</th>
+    <th>Visión: Ser una aplicación móvil que administra a peluquer@s, los cuales satisfacen la necesidad de un corte de cabello a los usuarios; ya no perdiendo tiempo en buscar una cita, o arriesgarse a ser contagiado. </th>
   </tr>
   <tr>
     <td>Soleado</td>
