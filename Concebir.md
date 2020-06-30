@@ -35,42 +35,42 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 </tr>
 <tr>
 <td>
-Peluquer@: Personas interesado en realizar coretes de cabello, con una certificación. 
+**Peluquer@:** Personas interesado en realizar coretes de cabello, con una certificación. 
 
-Personas: Usuarios con la necesidad de un corte de cabello.
+**Personas:** Usuarios con la necesidad de un corte de cabello.
 </td>
 <td>
-*Evitar contagio por el virus.
+*****Evitar contagio por el virus.
 
 
-*Satisfacer la necesidad de un corte de cabello.
+*****Satisfacer la necesidad de un corte de cabello.
 
-*Utilizar las herramientas electrónicas para satisfacer las necesidades.
-
-</td>
-<td>
-*Permitir a el usuario poder comunicarse con un peloquer@.
-
-
-*Mejor acceso a un corte de cabello. 
-
-*Solicitar citas.
-
-
-*Mostrar a los peluquer@ una nueva forma de trabajo. 
+*****Utilizar las herramientas electrónicas para satisfacer las necesidades.
 
 </td>
 <td>
-*Evitar contagio. 
-
-*Mantener un corte de cabello satisfactorio. 
+*****Permitir a el usuario poder comunicarse con un peloquer@.
 
 
-*Mejorar la calidad de acceso a un peluquer@. 
+*****Mejor acceso a un corte de cabello. 
 
-*Facilitar un modo de expansión para una forma de trabajo.
+*****Solicitar citas.
 
-*Disminuir la muerte por contagio. 
+
+*****Mostrar a los peluquer@ una nueva forma de trabajo. 
+
+</td>
+<td>
+*****Evitar contagio. 
+
+*****Mantener un corte de cabello satisfactorio. 
+
+
+*****Mejorar la calidad de acceso a un peluquer@. 
+
+*****Facilitar un modo de expansión para una forma de trabajo.
+
+*****Disminuir la muerte por contagio. 
 
 </td>
 </tr>
