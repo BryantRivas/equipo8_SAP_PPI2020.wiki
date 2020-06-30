@@ -35,6 +35,7 @@ https://emanuelfotosmedia.blogspot.com/p/blog-page_15.html
 </tr>
 <tr>
 <td>
+
 **Peluquer@:** Personas interesado en realizar coretes de cabello, con una certificación. 
 
 **Personas:** Usuarios con la necesidad de un corte de cabello.
