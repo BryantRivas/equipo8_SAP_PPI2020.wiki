@@ -136,6 +136,3 @@ Es un producto para el público que tienen que buscar un peluquer@ o barbe@ en l
 ***
 ## Validación con al menos 5 usuarios
 ![Validación Con 5 Usuarios](https://1.bp.blogspot.com/-cyjFE_4_sm0/XvE_ZTsFI5I/AAAAAAAAGfY/1xP1rLRctpkR0JSNxdFIgLBnAKxiqdWSQCK4BGAsYHg/w570-h625/Validacion%2BCuadrante%2B%25231.PNG)
-
-Puede encontrar la imagen en el siguiente link:
-https://emanuelfotosmedia.blogspot.com/p/blog-page_22.html
