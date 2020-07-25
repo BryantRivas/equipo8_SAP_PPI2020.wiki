@@ -9,7 +9,11 @@ Validación con al menos 5 usuarios de la propuesta de valor de la solución pro
 
 ***
 
-Historias de usuarios y criterios de aceptación - mapa de historias de usuarios.
+Historias de usuarios y criterios de aceptación
+
+***
+
+Mapa de historias de usuarios.
 
 ***
 
