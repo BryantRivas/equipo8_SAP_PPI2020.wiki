@@ -2,11 +2,6 @@
 
 https://marvelapp.com/ef3e9hh
 
-
-***
-
-# **Validación con al menos 5 usuarios de la propuesta de valor de la solución propuesta.**
-
 ***
 
 # **Historias de usuarios y criterios de aceptación**
@@ -88,3 +83,9 @@ Dado que la plataforma le permite al usuario ver el perfil de un trabajador, y l
 ***
 
 # **Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.**
+
+***
+
+# **Validación con al menos 5 usuarios de la propuesta de valor de la solución propuesta.**
+
+***
