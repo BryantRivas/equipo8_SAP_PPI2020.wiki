@@ -5,13 +5,13 @@ https://marvelapp.com/ef3e9hh
 
 ***
 
-**# Validación con al menos 5 usuarios de la propuesta de valor de la solución propuesta.**
+# **Validación con al menos 5 usuarios de la propuesta de valor de la solución propuesta.**
 
 ***
 
-**# Historias de usuarios y criterios de aceptación**
+# **Historias de usuarios y criterios de aceptación**
 
-HISTORIAS DE USUARIOS
+**## HISTORIAS DE USUARIOS**
 
 1.	Como trabajador, quiero ingresar a la plataforma funcional para que los clientes accedan a los servicios de peluquería o barbería más fácilmente en esta pandemia. 
 2.	Como cliente del aplicativo, quiero buscar un Barber@ o Peluquer@ cerca de mi ubicación actual para poder minimizar el trayecto y seguir las normas sanitarias en la pandemia.
@@ -20,7 +20,7 @@ HISTORIAS DE USUARIOS
 5.	Como cliente, quiero consultar el perfil de los barberos o peluquer@s para tener la certeza de contratar al trabajador, además de saber que es confiable. 
 
 
-CRITERIOS DE ACEPTACION
+**## CRITERIOS DE ACEPTACION**
 
 1.	Historia de usuario 1 criterios de aceptación: 
 o	La cuenta del barbero o peluquero no existe
@@ -61,7 +61,7 @@ Dado que la plataforma le permite al usuario ver el perfil de un trabajador, y l
 
 ***
 
-Mapa de historias de usuarios.
+# **Mapa de historias de usuarios.**
 
 ![Captura 1](https://1.bp.blogspot.com/-yosINudOKxo/XxzGZiqYBnI/AAAAAAAAG80/LC1_TFk-Fy0UKJB-LSXHZpziOraVprD9gCLcBGAsYHQ/s1269/Captura1.PNG)
 
@@ -73,4 +73,4 @@ Mapa de historias de usuarios.
 
 ***
 
-Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.
+# **Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.**
