@@ -14,9 +14,13 @@ https://marvelapp.com/ef3e9hh
 ## **HISTORIAS DE USUARIOS**
 
 **1.**	Como trabajador, quiero ingresar a la plataforma funcional para que los clientes accedan a los servicios de peluquería o barbería más fácilmente en esta pandemia. 
+
 **2.**	Como cliente del aplicativo, quiero buscar un Barber@ o Peluquer@ cerca de mi ubicación actual para poder minimizar el trayecto y seguir las normas sanitarias en la pandemia.
-**3.**	Como usuario, quiero ingresar a una plataforma funcional para acceder a un corte de cabello y no incumplir las normas sanitarias en la pandemia. 
+
+**3.**	Como usuario, quiero ingresar a una plataforma funcional para acceder a un corte de cabello y no incumplir las normas sanitarias en la pandemia.
+ 
 **4.**	Como trabajador, quiero ver mi perfil de trabajador, para poder modificarlo o actualizarlo en la plataforma.
+
 **5.** Como cliente, quiero consultar el perfil de los barberos o peluquer@s para tener la certeza de contratar al trabajador, además de saber que es confiable. 
 
 
