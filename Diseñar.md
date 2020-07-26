@@ -1,15 +1,15 @@
-_**Prototipo sucio o de baja fidelidad.**_
+# **Prototipo sucio o de baja fidelidad.**
 
 https://marvelapp.com/ef3e9hh
 
 
 ***
 
-Validación con al menos 5 usuarios de la propuesta de valor de la solución propuesta.
+**# Validación con al menos 5 usuarios de la propuesta de valor de la solución propuesta.**
 
 ***
 
-Historias de usuarios y criterios de aceptación
+**# Historias de usuarios y criterios de aceptación**
 
 HISTORIAS DE USUARIOS
 
