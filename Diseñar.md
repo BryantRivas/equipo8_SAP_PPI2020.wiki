@@ -26,7 +26,7 @@ https://marvelapp.com/ef3e9hh
 
 ## **CRITERIOS DE ACEPTACION**
 
-**1.**  ###**Historia de usuario 1 criterios de aceptación:** 
+**1.**  **### Historia de usuario 1 criterios de aceptación:** 
 
 **o** _**La cuenta del barbero o peluquero no existe**_
 Dado que la aplicación busca los datos en una base de datos cuando quieren ingresar los trabajadores a la plataforma, y la cuenta del barbero o peluquero no existe cuando los datos ingresados no coinciden en la base de datos, entonces la aplicación le permitirá registrarse como barbero o peluquero en la base de datos, y así hacer parte del grupo de trabajadores de la aplicación y trabajar como barbero o peluquer@.
