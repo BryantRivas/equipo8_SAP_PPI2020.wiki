@@ -36,7 +36,8 @@ Dado que la aplicación busca los datos en una base de datos cuando quieren ingr
 Dado que la aplicación busca los datos en una base de datos cuando quieren ingresar los trabajadores a la plataforma, y la cuenta del barbero o peluquero existe cuando los datos ingresados coinciden en la base de datos, entonces la aplicación le permitirá ingresar como barbero o peluquero en la plataforma, y así continuar trabajando con nuestra aplicación.
 
 
-**2.** **Historia de usuario 2 criterios de aceptación:** 
+**2.** 
+### **Historia de usuario 2 criterios de aceptación:** 
 
 **o** _**El barbero o peluquer@ que se busca no se encuentra**_
 Dado que la aplicación permite al usuario buscar un trabajador en específico, y los trabajadores se encuentran registrados en la base de datos, cuando el trabajador buscado no se encuentra en la base de datos, entonces la plataforma le mostrara una búsqueda errónea y un mensaje en el cual diga “Vuelve a intentarlo”.  
@@ -45,7 +46,8 @@ Dado que la aplicación permite al usuario buscar un trabajador en específico, 
 Dado que la aplicación permite al usuario buscar un trabajador en específico, y los trabajadores se encuentran registrados en la base de datos, cuando el trabajador buscado se encuentra en la base de datos, entonces la plataforma le mostrara una búsqueda con el perfil del trabajador que está buscando y le permitirá ver el perfil del mismo. 
 
 
-**3.** **Historia de usuario 3 criterios de aceptación:** 
+**3.** 
+### **Historia de usuario 3 criterios de aceptación:** 
 
 **o** _**El usuario tiene una cuenta de google**_ 
 Dado que la aplicación les permite a los usuarios solicitar a un trabajador con una cuenta de google, y el trabajador que se quiere solicitar esta registrado y permitido para trabajar, cuando el usuario tenga una cuenta de google entonces se le permitirá solicitar a un barbero de la plataforma y acceder a los servicios de barbería o peluquería. 
@@ -53,7 +55,8 @@ Dado que la aplicación les permite a los usuarios solicitar a un trabajador con
 **o** _**El usuario no tiene una cuenta de google**_ 
 Dado que la aplicación les permite a los usuarios solicitar a un trabajador con una cuenta de google, y el trabajador que se quiere solicitar esta registrado y permitido para trabajar, cuando el usuario no tenga una cuenta de google entonces no se le permitirá solicitar a un barbero de la plataforma y acceder a los servicios de barbería o peluquería; pero se le permitirá crear una cuenta de google para poder acceder. 
 
-**4.** **Historia de usuario 4 criterios de aceptación:** 
+**4.** 
+### **Historia de usuario 4 criterios de aceptación:** 
 
 **o** _**No se realiza una modificación del perfil**_
 Dado que la plataforma le permite al trabajador realizar cambios de su perfil, y quiere realizar un cambio o actualización al mismo, cuándo el trabajador no realice o complete la modificación, entonces la modificación será rechazada y no se guardara en la base de datos de los trabajadores.
@@ -62,7 +65,8 @@ Dado que la plataforma le permite al trabajador realizar cambios de su perfil, y
 Dado que la plataforma le permite al trabajador realizar cambios de su perfil, y quiere realizar un cambio o actualización al mismo, cuándo el trabajador realice o complete la modificación, entonces la modificación será aceptada y se guardara en la base de datos de los trabajadores.
 
 
-**5.** **Historia de usuario 5 criterios de aceptación:**
+**5.** 
+### **Historia de usuario 5 criterios de aceptación:**
 
 **o** _**El usuario selecciona el perfil de un trabajador**_
 Dado que la plataforma le permite al usuario ver el perfil de un trabajador, y le permite solicitarlo, cuando el usuario seleccione un perfil de un trabajador entonces se le permitirá verlo y además podrá solicitarlo y completar el proceso de solicitud. 
