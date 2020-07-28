@@ -85,9 +85,3 @@ Dado que la plataforma le permite al usuario ver el perfil de un trabajador, y l
 # **Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.**
 
 https://wireframe.cc/pro/pp/881ed90ed361398
-
-***
-
-# **Validación con al menos 5 usuarios de la propuesta de valor de la solución propuesta.**
-
-***
