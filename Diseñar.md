@@ -80,4 +80,4 @@ Imagen en:https://1.bp.blogspot.com/-TFiXFhDjd_E/XyYCYf4vwSI/AAAAAAAAHCQ/orBf4cs
 
 # **Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.**
 
-https://www.figma.com/file/r0gAAauWFoq0KHKABf8P8p/Barppi?node-id=29%3A1263
+https://www.figma.com/proto/r0gAAauWFoq0KHKABf8P8p/Barppi?node-id=0%3A2&viewport=-435%2C242%2C0.10637199133634567&scaling=scale-down
