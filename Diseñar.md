@@ -4,7 +4,6 @@ https://marvelapp.com/ef3e9hh
 
 ***
 
-# **Historias de usuarios y criterios de aceptación**
 
 ## **HISTORIAS DE USUARIOS Y CRITERIOS DE ACEPTACIÓN**
 
