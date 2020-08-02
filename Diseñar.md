@@ -10,6 +10,18 @@ https://marvelapp.com/ef3e9hh
 
 **1.**	Como trabajador, quiero ingresar a la plataforma funcional para que los clientes accedan a los servicios de peluquería o barbería más fácilmente en esta pandemia. 
 
+**1.**  
+### **Historia de usuario 1 criterios de aceptación:**
+
+**o** _**La cuenta del barbero o peluquero no existe**_
+Dado que la aplicación busca los datos en una base de datos cuando quieren ingresar los trabajadores a la plataforma, y la cuenta del barbero o peluquero no existe cuando los datos ingresados no coinciden en la base de datos, entonces la aplicación le permitirá registrarse como barbero o peluquero en la base de datos, y así hacer parte del grupo de trabajadores de la aplicación y trabajar como barbero o peluquer@.
+
+**o** _**La cuenta del barbero o peluquero ya existe**_
+Dado que la aplicación busca los datos en una base de datos cuando quieren ingresar los trabajadores a la plataforma, y la cuenta del barbero o peluquero existe cuando los datos ingresados coinciden en la base de datos, entonces la aplicación le permitirá ingresar como barbero o peluquero en la plataforma, y así continuar trabajando con nuestra aplicación.
+
+***
+
+
 **2.**	Como cliente del aplicativo, quiero buscar un Barber@ o Peluquer@ cerca de mi ubicación actual para poder minimizar el trayecto y seguir las normas sanitarias en la pandemia.
 
 **3.**	Como usuario, quiero ingresar a una plataforma funcional para acceder a un corte de cabello y no incumplir las normas sanitarias en la pandemia.
@@ -21,14 +33,7 @@ https://marvelapp.com/ef3e9hh
 
 ## **CRITERIOS DE ACEPTACION**
 
-**1.**  
-### **Historia de usuario 1 criterios de aceptación:**
 
-**o** _**La cuenta del barbero o peluquero no existe**_
-Dado que la aplicación busca los datos en una base de datos cuando quieren ingresar los trabajadores a la plataforma, y la cuenta del barbero o peluquero no existe cuando los datos ingresados no coinciden en la base de datos, entonces la aplicación le permitirá registrarse como barbero o peluquero en la base de datos, y así hacer parte del grupo de trabajadores de la aplicación y trabajar como barbero o peluquer@.
-
-**o** _**La cuenta del barbero o peluquero ya existe**_
-Dado que la aplicación busca los datos en una base de datos cuando quieren ingresar los trabajadores a la plataforma, y la cuenta del barbero o peluquero existe cuando los datos ingresados coinciden en la base de datos, entonces la aplicación le permitirá ingresar como barbero o peluquero en la plataforma, y así continuar trabajando con nuestra aplicación.
 
 
 **2.** 
