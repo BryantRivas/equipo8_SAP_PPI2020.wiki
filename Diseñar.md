@@ -72,13 +72,7 @@ Dado que la plataforma le permite al usuario ver el perfil de un trabajador, y l
 
 # **Mapa de historias de usuarios.**
 
-![Captura 1](https://1.bp.blogspot.com/-yosINudOKxo/XxzGZiqYBnI/AAAAAAAAG80/LC1_TFk-Fy0UKJB-LSXHZpziOraVprD9gCLcBGAsYHQ/s1269/Captura1.PNG)
-
-![Captura 2](https://1.bp.blogspot.com/-xUWwTnjWWFI/XxzGZuKPShI/AAAAAAAAG84/9VSNo-b-6nA26PmH6Yluh7S7juAj313cACLcBGAsYHQ/s1238/Captura2.PNG)
-
-![Captura 3](https://1.bp.blogspot.com/-s8dMPscwQJc/XxzGZkDb95I/AAAAAAAAG88/5GK07gt4JT461H_JlOeAMg6wjwehsDUxwCLcBGAsYHQ/s1174/Captura3.PNG)
-
-![Captura 4](https://1.bp.blogspot.com/-bUITCnsaHG0/XxzGZ-53WvI/AAAAAAAAG9A/MpJVrul5VPYvnOvQGZ9rIumVeQr8hz5GwCLcBGAsYHQ/s1178/Captura4.PNG)
+![Mapa de historias de usuario](https://1.bp.blogspot.com/-TFiXFhDjd_E/XyYCYf4vwSI/AAAAAAAAHCQ/orBf4csdawU_3ONm-kzlritYs7jdMvDhQCLcBGAsYHQ/s3423/Mapa%2Bde%2Bhistorias%2Bde%2Busuario.jpeg)
 
 ***
 
