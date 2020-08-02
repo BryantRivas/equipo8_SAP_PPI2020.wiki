@@ -74,6 +74,8 @@ Dado que la plataforma le permite al usuario ver el perfil de un trabajador, y l
 
 ![Mapa de historias de usuario](https://1.bp.blogspot.com/-TFiXFhDjd_E/XyYCYf4vwSI/AAAAAAAAHCQ/orBf4csdawU_3ONm-kzlritYs7jdMvDhQCLcBGAsYHQ/s3423/Mapa%2Bde%2Bhistorias%2Bde%2Busuario.jpeg)
 
+Imagen en:https://1.bp.blogspot.com/-TFiXFhDjd_E/XyYCYf4vwSI/AAAAAAAAHCQ/orBf4csdawU_3ONm-kzlritYs7jdMvDhQCLcBGAsYHQ/s3423/Mapa%2Bde%2Bhistorias%2Bde%2Busuario.jpeg
+
 ***
 
 # **Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.**
