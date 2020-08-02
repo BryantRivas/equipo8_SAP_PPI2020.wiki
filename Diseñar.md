@@ -10,8 +10,7 @@ https://marvelapp.com/ef3e9hh
 
 **1.**	Como trabajador, quiero ingresar a la plataforma funcional para que los clientes accedan a los servicios de peluquería o barbería más fácilmente en esta pandemia. 
 
-**1.**  
-### **Historia de usuario 1 criterios de aceptación:**
+### **Criterios de aceptación:**
 
 **o** _**La cuenta del barbero o peluquero no existe**_
 Dado que la aplicación busca los datos en una base de datos cuando quieren ingresar los trabajadores a la plataforma, y la cuenta del barbero o peluquero no existe cuando los datos ingresados no coinciden en la base de datos, entonces la aplicación le permitirá registrarse como barbero o peluquero en la base de datos, y así hacer parte del grupo de trabajadores de la aplicación y trabajar como barbero o peluquer@.
@@ -23,6 +22,17 @@ Dado que la aplicación busca los datos en una base de datos cuando quieren ingr
 
 
 **2.**	Como cliente del aplicativo, quiero buscar un Barber@ o Peluquer@ cerca de mi ubicación actual para poder minimizar el trayecto y seguir las normas sanitarias en la pandemia.
+
+### **Criterios de aceptación:** 
+
+**o** _**El barbero o peluquer@ que se busca no se encuentra**_
+Dado que la aplicación permite al usuario buscar un trabajador en específico, y los trabajadores se encuentran registrados en la base de datos, cuando el trabajador buscado no se encuentra en la base de datos, entonces la plataforma le mostrara una búsqueda errónea y un mensaje en el cual diga “Vuelve a intentarlo”.  
+
+**o** _**El barbero o peluquer@ que se busca se encuentra**_
+Dado que la aplicación permite al usuario buscar un trabajador en específico, y los trabajadores se encuentran registrados en la base de datos, cuando el trabajador buscado se encuentra en la base de datos, entonces la plataforma le mostrara una búsqueda con el perfil del trabajador que está buscando y le permitirá ver el perfil del mismo. 
+
+***
+
 
 **3.**	Como usuario, quiero ingresar a una plataforma funcional para acceder a un corte de cabello y no incumplir las normas sanitarias en la pandemia.
  
@@ -36,14 +46,7 @@ Dado que la aplicación busca los datos en una base de datos cuando quieren ingr
 
 
 
-**2.** 
-### **Historia de usuario 2 criterios de aceptación:** 
 
-**o** _**El barbero o peluquer@ que se busca no se encuentra**_
-Dado que la aplicación permite al usuario buscar un trabajador en específico, y los trabajadores se encuentran registrados en la base de datos, cuando el trabajador buscado no se encuentra en la base de datos, entonces la plataforma le mostrara una búsqueda errónea y un mensaje en el cual diga “Vuelve a intentarlo”.  
-
-**o** _**El barbero o peluquer@ que se busca se encuentra**_
-Dado que la aplicación permite al usuario buscar un trabajador en específico, y los trabajadores se encuentran registrados en la base de datos, cuando el trabajador buscado se encuentra en la base de datos, entonces la plataforma le mostrara una búsqueda con el perfil del trabajador que está buscando y le permitirá ver el perfil del mismo. 
 
 
 **3.** 
