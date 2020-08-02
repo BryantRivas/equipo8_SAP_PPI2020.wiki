@@ -6,7 +6,7 @@ https://marvelapp.com/ef3e9hh
 
 # **Historias de usuarios y criterios de aceptación**
 
-## **HISTORIAS DE USUARIOS**
+## **HISTORIAS DE USUARIOS Y CRITERIOS DE ACEPTACIÓN**
 
 **1.**	Como trabajador, quiero ingresar a la plataforma funcional para que los clientes accedan a los servicios de peluquería o barbería más fácilmente en esta pandemia. 
 
@@ -35,22 +35,8 @@ Dado que la aplicación permite al usuario buscar un trabajador en específico, 
 
 
 **3.**	Como usuario, quiero ingresar a una plataforma funcional para acceder a un corte de cabello y no incumplir las normas sanitarias en la pandemia.
- 
-**4.**	Como trabajador, quiero ver mi perfil de trabajador, para poder modificarlo o actualizarlo en la plataforma.
 
-**5.** Como cliente, quiero consultar el perfil de los barberos o peluquer@s para tener la certeza de contratar al trabajador, además de saber que es confiable. 
-
-
-## **CRITERIOS DE ACEPTACION**
-
-
-
-
-
-
-
-**3.** 
-### **Historia de usuario 3 criterios de aceptación:** 
+### **Criterios de aceptación:** 
 
 **o** _**El usuario tiene una cuenta de google**_ 
 Dado que la aplicación les permite a los usuarios solicitar a un trabajador con una cuenta de google, y el trabajador que se quiere solicitar esta registrado y permitido para trabajar, cuando el usuario tenga una cuenta de google entonces se le permitirá solicitar a un barbero de la plataforma y acceder a los servicios de barbería o peluquería. 
@@ -58,7 +44,12 @@ Dado que la aplicación les permite a los usuarios solicitar a un trabajador con
 **o** _**El usuario no tiene una cuenta de google**_ 
 Dado que la aplicación les permite a los usuarios solicitar a un trabajador con una cuenta de google, y el trabajador que se quiere solicitar esta registrado y permitido para trabajar, cuando el usuario no tenga una cuenta de google entonces no se le permitirá solicitar a un barbero de la plataforma y acceder a los servicios de barbería o peluquería; pero se le permitirá crear una cuenta de google para poder acceder. 
 
-**4.** 
+
+***
+
+ 
+**4.**	Como trabajador, quiero ver mi perfil de trabajador, para poder modificarlo o actualizarlo en la plataforma.
+ 
 ### **Historia de usuario 4 criterios de aceptación:** 
 
 **o** _**No se realiza una modificación del perfil**_
@@ -68,13 +59,15 @@ Dado que la plataforma le permite al trabajador realizar cambios de su perfil, y
 Dado que la plataforma le permite al trabajador realizar cambios de su perfil, y quiere realizar un cambio o actualización al mismo, cuándo el trabajador realice o complete la modificación, entonces la modificación será aceptada y se guardara en la base de datos de los trabajadores.
 
 
-**5.** 
-### **Historia de usuario 5 criterios de aceptación:**
+***
+
+
+**5.** Como cliente, quiero consultar el perfil de los barberos o peluquer@s para tener la certeza de contratar al trabajador, además de saber que es confiable. 
+
+### **Criterios de aceptación:**
 
 **o** _**El usuario selecciona el perfil de un trabajador**_
 Dado que la plataforma le permite al usuario ver el perfil de un trabajador, y le permite solicitarlo, cuando el usuario seleccione un perfil de un trabajador entonces se le permitirá verlo y además podrá solicitarlo y completar el proceso de solicitud. 
-
-
 
 ***
 
