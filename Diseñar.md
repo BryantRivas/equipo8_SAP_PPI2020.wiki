@@ -90,8 +90,12 @@ https://www.figma.com/proto/r0gAAauWFoq0KHKABf8P8p/Barppi?node-id=0%3A2&viewport
 ![OOUX](https://1.bp.blogspot.com/-qLiU8RkYd1w/XynJdxfyr7I/AAAAAAAAHDc/tBjN_Za8tkoItu1UA56WosZQHXmVNZuswCLcBGAsYHQ/w1000-h720/Metodologia%2BOOUX.PNG)
 
 
-Flujo de tareas
+***
 
+# **Flujo de tareas**
+
+
+***
 
 ![1](https://1.bp.blogspot.com/--rJLMBVfRhU/Xyw8CZcEb2I/AAAAAAAAHEo/6ZHgxQMlR04jDuYYQjfRwfloGSdt28ZxwCLcBGAsYHQ/s795/1.PNG)
 
