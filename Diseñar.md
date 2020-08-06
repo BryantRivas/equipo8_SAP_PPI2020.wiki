@@ -94,16 +94,22 @@ https://www.figma.com/proto/r0gAAauWFoq0KHKABf8P8p/Barppi?node-id=0%3A2&viewport
 
 # **Flujo de tareas**
 
-
 ***
 
 ![1](https://1.bp.blogspot.com/--rJLMBVfRhU/Xyw8CZcEb2I/AAAAAAAAHEo/6ZHgxQMlR04jDuYYQjfRwfloGSdt28ZxwCLcBGAsYHQ/s795/1.PNG)
 
+***
 
 ![2](https://1.bp.blogspot.com/-yAgPXWgRRGA/Xyw8CRCsF3I/AAAAAAAAHEg/1Nmfob19mf0U32b3f2pQ5HQPYx4sDc7dACLcBGAsYHQ/s786/2.PNG)
 
+***
+
 ![3](https://1.bp.blogspot.com/-yDAriMdFzoc/Xyw8CUWjmnI/AAAAAAAAHEk/aoTHZfeoD6oC8LmOjpuSRYbWLps0RJ7FQCLcBGAsYHQ/s841/3.PNG)
 
+***
+
 ![4](https://1.bp.blogspot.com/-2lxiZAfZw-A/Xyw8C1rBbeI/AAAAAAAAHEs/8NBDpq5v4kcTr_LUjJH4UoDi_6uQI3ljwCLcBGAsYHQ/s814/4.PNG)
+
+***
 
 ![5](https://1.bp.blogspot.com/-LAhTD_1cKzA/Xyw8DCT_ggI/AAAAAAAAHEw/M1bCO5-rbTk36E0ccAVJIM4iP9Q1c-l_ACLcBGAsYHQ/s825/5.PNG)
