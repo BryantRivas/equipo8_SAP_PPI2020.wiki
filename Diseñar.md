@@ -97,7 +97,9 @@ https://www.figma.com/proto/r0gAAauWFoq0KHKABf8P8p/Barppi?node-id=0%3A2&viewport
 </tr>
 <tr>
 <td>
-
+<td>
+Enesta parte
+</td>
 **Peluquer@:** Personas interesado en realizar coretes de cabello, con una certificación. 
 
 **Personas:** Usuarios con la necesidad de un corte de cabello.
